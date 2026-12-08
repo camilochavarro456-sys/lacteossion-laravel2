@@ -1,0 +1,700 @@
+/* =========================================
+   RRHH — Formulario de Oferta Laboral inicio
+   ========================================= */
+
+/* Tarjeta un poco más ancha que el login */
+.panel-card.oferta-card {
+    max-width: 720px;
+}
+
+/* Subtítulos de sección con icono menta */
+.oferta-section-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #148F77;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin: 1.8rem 0 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #E8F8F5;
+}
+.oferta-section-title:first-of-type { margin-top: 0.5rem; }
+.oferta-section-title i {
+    font-size: 1.1rem;
+    color: #48C9B0;
+}
+
+/* Textareas con más aire */
+.oferta-card textarea.form-control {
+    min-height: 130px;
+    line-height: 1.55;
+    font-size: 0.95rem;
+}
+
+/* Ayuda visual de contador de caracteres (opcional, se activa con JS si quieres) */
+.oferta-card .form-text {
+    font-size: 0.82rem;
+    color: #5D6D7E;
+    margin-top: 0.35rem;
+}
+
+/* Botón publicar con icono a la izquierda */
+.oferta-card .btn-panel-submit {
+    margin-top: 0.5rem;
+}
+
+/* Estado "vista previa" del título (chip menta arriba del form) */
+.oferta-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #E8F8F5;
+    color: #148F77;
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 0.35rem 0.9rem;
+    border-radius: 50px;
+    margin-bottom: 1.2rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .panel-card.oferta-card { padding: 1.8rem 1.2rem; }
+    .oferta-section-title { font-size: 0.85rem; }
+}
+
+/* =========================================
+   RRHH — Formulario de Oferta Laboral final
+   ========================================= */
+
+
+/* =========================================
+   RRHH — Tabla de Postulaciones inicio
+   ========================================= */
+
+/* Tarjeta más ancha para tabla */
+.panel-card.postulaciones-card {
+    max-width: 1100px;
+    padding: 2rem 2.5rem;
+}
+
+/* Título de tabla */
+.postulaciones-card h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* Tabla con estilo menta */
+.table-rrhh {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 1rem;
+}
+
+.table-rrhh thead {
+    background: linear-gradient(135deg, #E8F8F5 0%, #D1F2EB 100%);
+}
+
+.table-rrhh thead th {
+    color: #148F77;
+    font-weight: 700;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 1rem 0.8rem;
+    border: none;
+    border-bottom: 2px solid #A3E4D7;
+    white-space: nowrap;
+}
+
+.table-rrhh tbody tr {
+    transition: background 0.2s ease;
+}
+
+.table-rrhh tbody tr:hover {
+    background: #F8FDFB;
+}
+
+.table-rrhh tbody td {
+    padding: 1rem 0.8rem;
+    border-bottom: 1px solid #E8F8F5;
+    vertical-align: middle;
+    font-size: 0.92rem;
+    color: #2C3E50;
+}
+
+/* Badge de estado */
+.badge-estado {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: #E8F8F5;
+    color: #148F77;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.4rem 0.9rem;
+    border-radius: 50px;
+    border: 1px solid #A3E4D7;
+}
+
+.badge-estado.sin-estado {
+    background: #F5F5F5;
+    color: #95A5A6;
+    border-color: #E0E0E0;
+}
+
+/* Formulario inline en tabla */
+.form-actualizar {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-actualizar .form-select {
+    border: 2px solid #E8F8F5;
+    border-radius: 12px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+    width: 160px;
+    transition: all 0.3s ease;
+}
+
+.form-actualizar .form-select:focus {
+    border-color: #48C9B0;
+    box-shadow: 0 0 0 0.15rem rgba(72, 201, 176, 0.2);
+    outline: none;
+}
+
+.btn-actualizar {
+    background: linear-gradient(135deg, #48C9B0 0%, #1ABC9C 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.45rem 1rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.btn-actualizar:hover {
+    background: linear-gradient(135deg, #1ABC9C 0%, #148F77 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(72, 201, 176, 0.3);
+    color: #fff;
+}
+
+/* Alerta info (sin postulaciones) */
+.alert-info {
+    background: linear-gradient(135deg, #E8F8F5 0%, #D1F2EB 100%);
+    border: 1px solid #A3E4D7;
+    border-radius: 12px;
+    color: #148F77;
+    font-size: 0.95rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Responsive: tabla con scroll horizontal */
+@media (max-width: 768px) {
+    .panel-card.postulaciones-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .table-rrhh thead th,
+    .table-rrhh tbody td {
+        padding: 0.7rem 0.5rem;
+        font-size: 0.82rem;
+    }
+    
+    .form-actualizar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .form-actualizar .form-select {
+        width: 100%;
+    }
+}
+/* =========================================
+   RRHH — Tabla de Postulaciones final
+   ========================================= */
+
+/* =========================================
+   RRHH — Registro de Usuario RRHH (solo Admin)
+   ========================================= */
+
+/* Chip de acceso restringido */
+.admin-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: linear-gradient(135deg, #1ABC9C 0%, #148F77 100%);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    margin-bottom: 1.2rem;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    box-shadow: 0 3px 10px rgba(26, 188, 156, 0.3);
+}
+
+/* Tarjeta con ancho intermedio (entre login y tabla) */
+.panel-card.registro-rrhh-card {
+    max-width: 560px;
+}
+
+/* Grid 2 columnas para campos cortos (nombre/apellido, teléfono/dirección) */
+.form-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form-grid-2 .mb-3 {
+    margin-bottom: 0 !important;
+}
+
+/* Separador visual entre bloques */
+.form-block-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #A3E4D7, transparent);
+    margin: 1.5rem 0;
+}
+
+/* Botón registrar con icono de escudo */
+.btn-registrar-rrhh {
+    background: linear-gradient(135deg, #48C9B0 0%, #1ABC9C 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 0.9rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 18px rgba(72, 201, 176, 0.4);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.btn-registrar-rrhh:hover {
+    background: linear-gradient(135deg, #1ABC9C 0%, #148F77 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(72, 201, 176, 0.5);
+    color: #fff;
+}
+
+/* Nota de seguridad al pie del form */
+.security-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    background: #E8F8F5;
+    border: 1px solid #A3E4D7;
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    margin-top: 1.5rem;
+    font-size: 0.82rem;
+    color: #148F77;
+    line-height: 1.4;
+}
+
+.security-note i {
+    font-size: 1rem;
+    color: #1ABC9C;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+/* Responsive: en móvil el grid se apila */
+@media (max-width: 576px) {
+    .form-grid-2 {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .form-grid-2 .mb-3 {
+        margin-bottom: 1.4rem !important;
+    }
+}
+/* =========================================
+   RRHH — Registro de Usuario RRHH (solo Admin)
+   ========================================= */
+
+/* =========================================
+Layout de Reportes (cabecera + botones) inicio
+========================================= */
+
+/* Cabecera del reporte: título a la izquierda, acciones a la derecha */
+.reporte-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #E8F8F5;
+}
+
+.reporte-header h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #2C3E50;
+    text-align: left;
+}
+
+.reporte-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+/* Botón Descargar PDF (rojo suave, no el rojo agresivo de bootstrap) */
+.btn-descargar-pdf {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: linear-gradient(135deg, #E74C3C 0%, #C0392B 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 0.55rem 1.2rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(231, 76, 60, 0.25);
+}
+
+.btn-descargar-pdf:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(231, 76, 60, 0.35);
+    color: #fff;
+}
+
+/* Botón Volver (gris menta, no el gris plano) */
+.btn-volver-reporte {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #fff;
+    color: #5D6D7E;
+    border: 2px solid #E8E8E8;
+    border-radius: 50px;
+    padding: 0.55rem 1.2rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-volver-reporte:hover {
+    background: #E8F8F5;
+    border-color: #A3E4D7;
+    color: #148F77;
+    transform: translateY(-2px);
+}
+
+/* Contenedor de tabla de reporte */
+.reporte-table-wrapper {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(72, 201, 176, 0.1);
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+/* Tabla de reporte con celdas de texto largo legibles */
+.table-reporte {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-reporte thead {
+    background: linear-gradient(135deg, #1ABC9C 0%, #148F77 100%);
+}
+
+.table-reporte thead th {
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 1rem 0.9rem;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.table-reporte tbody tr {
+    transition: background 0.2s ease;
+}
+
+.table-reporte tbody tr:nth-child(even) {
+    background: #F8FDFB;
+}
+
+.table-reporte tbody tr:hover {
+    background: #E8F8F5;
+}
+
+.table-reporte tbody td {
+    padding: 1rem 0.9rem;
+    border-bottom: 1px solid #E8F8F5;
+    font-size: 0.92rem;
+    color: #2C3E50;
+    vertical-align: top;
+}
+
+/* Celda de ID centrada y en chip */
+.table-reporte td.celda-id {
+    text-align: center;
+    font-weight: 700;
+    color: #148F77;
+}
+
+.table-reporte td.celda-id span {
+    display: inline-block;
+    background: #E8F8F5;
+    color: #148F77;
+    padding: 0.25rem 0.7rem;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    min-width: 32px;
+}
+
+/* Celda de título en negrita */
+.table-reporte td.celda-titulo {
+    font-weight: 600;
+    color: #2C3E50;
+    min-width: 160px;
+}
+
+/* Celda de ubicación */
+.table-reporte td.celda-ubicacion {
+    color: #5D6D7E;
+    min-width: 120px;
+}
+
+/* Celda de requisitos: TEXTO COMPLETO, sin truncar */
+.table-reporte td.celda-requisitos {
+    min-width: 280px;
+    max-width: 400px;
+    white-space: normal;        /* <-- Esto arregla el truncado */
+    word-wrap: break-word;
+    word-break: break-word;
+    line-height: 1.55;
+    color: #5D6D7E;
+    font-size: 0.88rem;
+}
+
+/* Celda de fecha en formato legible */
+.table-reporte td.celda-fecha {
+    color: #5D6D7E;
+    white-space: nowrap;
+    font-size: 0.88rem;
+}
+
+/* Contador de registros */
+.reporte-contador {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #E8F8F5;
+    color: #148F77;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.35rem 0.9rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+/* Estado vacío */
+.reporte-vacio {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #95A5A6;
+}
+
+.reporte-vacio i {
+    font-size: 3rem;
+    color: #A3E4D7;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Responsive: en móvil el header se apila */
+@media (max-width: 768px) {
+    .reporte-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .reporte-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    .table-reporte td.celda-requisitos {
+        min-width: 200px;
+    }
+}
+/* =========================================
+Layout de Reportes (cabecera + botones) final
+========================================= */
+
+/* =========================================
+   Reportes — Formulario de Búsqueda/Filtro INICIO
+   ========================================= */
+
+.reporte-filtro-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    padding: 1.2rem 1.5rem;
+    background: #F8FDFB;
+    border: 1px solid #E8F8F5;
+    border-radius: 16px;
+}
+
+.reporte-filtro-form .filtro-input-group {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.reporte-filtro-form .filtro-input-group label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #148F77;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.reporte-filtro-form .filtro-input-group label i {
+    font-size: 1rem;
+}
+
+.reporte-filtro-form .form-control-filtro {
+    border: 2px solid #E8F8F5;
+    border-radius: 50px;
+    padding: 0.7rem 1.3rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    background: #fff;
+}
+
+.reporte-filtro-form .form-control-filtro:focus {
+    border-color: #48C9B0;
+    box-shadow: 0 0 0 0.2rem rgba(72, 201, 176, 0.18);
+    outline: none;
+}
+
+.reporte-filtro-form .form-control-filtro::placeholder {
+    color: #95A5A6;
+    opacity: 0.7;
+}
+
+.reporte-filtro-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.btn-buscar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: linear-gradient(135deg, #48C9B0 0%, #1ABC9C 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 0.7rem 1.4rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(72, 201, 176, 0.25);
+}
+
+.btn-buscar:hover {
+    background: linear-gradient(135deg, #1ABC9C 0%, #148F77 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(72, 201, 176, 0.35);
+    color: #fff;
+}
+
+.btn-limpiar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #fff;
+    color: #5D6D7E;
+    border: 2px solid #E8E8E8;
+    border-radius: 50px;
+    padding: 0.7rem 1.4rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-limpiar:hover {
+    background: #E8F8F5;
+    border-color: #A3E4D7;
+    color: #148F77;
+    transform: translateY(-2px);
+}
+
+/* Indicador de filtro activo (aparece cuando hay búsqueda) */
+.filtro-activo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #E8F8F5;
+    color: #148F77;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.35rem 0.9rem;
+    border-radius: 50px;
+    margin-left: 0.5rem;
+}
+
+.filtro-activo i {
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .reporte-filtro-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .reporte-filtro-actions {
+        justify-content: stretch;
+    }
+    .btn-buscar, .btn-limpiar {
+        flex: 1;
+        justify-content: center;
+    }
+}
+/*=========================================
+Reportes — Formulario de Búsqueda/Filtro FINAL
+========================================= */

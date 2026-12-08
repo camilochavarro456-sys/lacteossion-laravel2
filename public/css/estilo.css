@@ -1,0 +1,1659 @@
+/*==============================================================================================
+css index inicio
+================================================================================================*/
+/* =========================================
+Configuración Global
+========================================= */
+:root {
+    --mint-primary: #48C9B0;
+    --mint-secondary: #76D7C4;
+    --mint-light: #A3E4D7;
+    --mint-pale: #E8F8F5;
+    --mint-dark: #1ABC9C;
+    --white: #FFFFFF;
+    --text-dark: #2C3E50;
+    --text-gray: #5D6D7E;
+    --shadow-soft: 0 8px 24px rgba(72, 201, 176, 0.15);
+    --shadow-hover: 0 12px 32px rgba(72, 201, 176, 0.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--mint-pale);
+    background-image: linear-gradient(135deg, var(--mint-pale) 0%, var(--white) 100%);
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+
+/*=========================================
+Navbar
+=========================================*/
+.navbar {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(72, 201, 176, 0.1);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--text-dark) !important;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    color: var(--mint-dark) !important;
+}
+
+.navbar-brand i {
+    color: var(--mint-primary);
+    font-size: 1.8rem;
+    margin-right: 0.5rem;
+}
+
+.nav-link {
+    color: var(--text-gray) !important;
+    font-weight: 600;
+    margin: 0 0.25rem;
+    padding: 0.5rem 1rem !important;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--mint-dark) !important;
+    background-color: var(--mint-pale);
+}
+
+/*=========================================
+Hero Section
+=========================================*/
+.hero-section {
+    background: linear-gradient(135deg, var(--mint-primary) 0%, var(--mint-secondary) 100%);
+    border-radius: 24px;
+    padding: 4rem 3rem;
+    box-shadow: var(--shadow-soft);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.hero-section::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -5%;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Botones */
+.btn-verde {
+    background-color: var(--white);
+    color: var(--mint-dark);
+    border: 2px solid var(--white);
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-verde:hover {
+    background-color: var(--mint-pale);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    color: var(--mint-dark);
+}
+
+.btn-amarillo {
+    background-color: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-amarillo:hover {
+    background-color: var(--white);
+    color: var(--mint-dark);
+    transform: translateY(-3px);
+}
+
+/*=========================================
+Tarjetas de Productos
+=========================================*/
+#productos {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.producto-card {
+    background: var(--white);
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: var(--shadow-soft);
+    height: 100%;
+}
+
+.producto-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.producto-header {
+    background: linear-gradient(135deg, var(--mint-pale) 0%, var(--mint-light) 100%);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.producto-icon {
+    font-size: 2.5rem;
+    color: var(--mint-dark);
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.producto-title {
+    color: var(--text-dark);
+    font-weight: 700;
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+.producto-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.producto-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.producto-text {
+    color: var(--text-gray);
+    text-align: center;
+    padding: 1rem;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/*=========================================
+Sección de Beneficios
+=========================================*/
+.beneficio-item {
+    padding: 2rem 1.5rem;
+    background: var(--white);
+    border-radius: 20px;
+    margin: 1rem 0;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-soft);
+}
+
+.beneficio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    background: linear-gradient(135deg, var(--mint-pale) 0%, var(--white) 100%);
+}
+
+.beneficio-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    background: linear-gradient(135deg, var(--mint-primary) 0%, var(--mint-secondary) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(72, 201, 176, 0.3);
+}
+
+.beneficio-icon i {
+    font-size: 2.2rem;
+    color: var(--white);
+}
+
+.beneficio-title {
+    color: var(--text-dark);
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/*=========================================
+Responsive
+=========================================*/
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-section {
+        padding: 2.5rem 1.5rem;
+    }
+
+    .d-flex.gap-3 {
+        flex-direction: column;
+    }
+
+    .btn-verde, .btn-amarillo {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/*==============================================================================================
+css index final
+================================================================================================*/
+/*=============================================================================================
+css login inicio
+================================================================================================*/
+/*=========================================
+Variables - Paleta Verde Menta
+=========================================*/
+:root {
+    --mint-primary: #48C9B0;
+    --mint-secondary: #76D7C4;
+    --mint-light: #A3E4D7;
+    --mint-pale: #E8F8F5;
+    --mint-dark: #1ABC9C;
+    --mint-deep: #148F77;
+    --white: #FFFFFF;
+    --bg-cream: #FDFBF7;
+    --text-dark: #2C3E50;
+    --text-gray: #5D6D7E;
+    --text-light: #95A5A6;
+    --shadow-card: 0 10px 40px rgba(72, 201, 176, 0.15);
+    --shadow-soft: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/*=========================================
+Navbar
+=========================================*/
+.navbar-login {
+    background: linear-gradient(135deg, var(--mint-dark) 0%, var(--mint-deep) 100%);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(26, 188, 156, 0.3);
+}
+
+.navbar-login .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: var(--prymary) !important;
+    font-weight: 700;
+    font-size: 1.4rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+.navbar-brand i {
+    font-size: 1.8rem;
+    color: var(--mint-pale);
+}
+
+.nav-link-volver {
+    color: var(--prymary) !important;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.4rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.nav-link-volver:hover {
+    background: var(--white);
+    color: var(--mint-dark) !important;
+    border-color: var(--white);
+}
+
+/*=========================================
+Contenedor Login
+=========================================*/
+.container-login {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    position: relative;
+}
+
+/* circulo arriba de la tarjeta */
+.login-logo {
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, var(--mint-primary) 0%, var(--mint-secondary) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -45px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 8px 25px rgba(72, 201, 176, 0.4);
+    border: 4px solid var(--bg-cream);
+    animation: floatLogo 3s ease-in-out infinite;
+}
+
+@keyframes floatLogo {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/*=========================================
+Tarjeta de Login
+=========================================*/
+.login-card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow-card);
+    border: none;
+    width: 100%;
+    max-width: 440px;
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.login-card .card-body {
+    padding: 3.5rem 2.5rem 2.5rem !important;
+}
+
+.login-titulo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 0.3rem;
+}
+
+.login-subtitulo {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+/*=========================================
+Alertas
+=========================================*/
+.alert-danger {
+    background: linear-gradient(135deg, #FFE5E5 0%, #FFD0D0 100%);
+    border: none;
+    border-radius: 12px;
+    color: #C0392B;
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/*=========================================
+Formulario
+=========================================*/
+.form-label {
+    font-weight: 600;
+    color: var(--text-dark);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    border: 2px solid var(--mint-pale);
+    border-radius: 50px;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    background: var(--white);
+}
+
+.form-control:focus {
+    border-color: var(--mint-primary);
+    box-shadow: 0 0 0 0.2rem rgba(72, 201, 176, 0.2);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: var(--text-light);
+    opacity: 0.6;
+}
+
+.form-control.is-invalid {
+    border-color: #E74C3C;
+}
+
+.invalid-feedback {
+    font-size: 0.8rem;
+    color: #E74C3C;
+    margin-top: 0.3rem;
+}
+
+/*=========================================
+Botón Acceder
+=========================================*/
+.btn-acceder {
+    background: linear-gradient(135deg, var(--mint-primary) 0%, var(--mint-dark) 100%);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    padding: 0.85rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(72, 201, 176, 0.4);
+}
+
+.btn-acceder:hover {
+    background: linear-gradient(135deg, var(--mint-dark) 0%, var(--mint-deep) 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(72, 201, 176, 0.5);
+    color: var(--white);
+}
+
+.btn-acceder:active {
+    transform: translateY(0);
+}
+
+/*=========================================
+Links
+=========================================*/
+.login-link {
+    color: var(--mint-dark);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.login-link:hover {
+    color: var(--mint-deep);
+    text-decoration: underline;
+}
+
+/*=========================================
+Footer
+=========================================*/
+.footer-login {
+    padding: 1.5rem;
+    color: var(--text-light);
+    font-size: 0.85rem;
+    margin-top: auto;
+}
+
+.footer-login p {
+    margin: 0;
+}
+
+/*=========================================
+Responsive
+=========================================*/
+@media (max-width: 576px) {
+    .login-card .card-body {
+        padding: 3rem 1.5rem 2rem !important;
+    }
+
+    .login-titulo {
+        font-size: 1.5rem;
+    }
+
+    .login-logo {
+        width: 75px;
+        height: 75px;
+        margin-bottom: -37px;
+    }
+
+    .login-logo i {
+        font-size: 2.5rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .nav-link-volver {
+        font-size: 0.85rem;
+        padding: 0.3rem 0.8rem;
+    }
+}
+/*=================================================================================================
+css - login final
+====================================================================================================*/
+/*=================================================================================================
+css inicio (aspirante) inicio
+====================================================================================================*/
+.panel-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background-color: var(--bg-cream);
+    background-image: linear-gradient(135deg, var(--bg-cream) 0%, var(--mint-pale) 100%);
+    position: relative;
+}
+
+/* Decoración de fondo sutil */
+.panel-container::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(72, 201, 176, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.panel-card {
+    background: var(--white);
+    border-radius: 24px;
+    box-shadow: var(--shadow-card);
+    width: 100%;
+    max-width: 480px;
+    padding: 3rem 2.5rem;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 0.6s ease;
+}
+
+.panel-icon-wrapper {
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, var(--mint-pale) 0%, var(--mint-light) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    border: 3px solid var(--white);
+    box-shadow: 0 5px 15px rgba(72, 201, 176, 0.2);
+}
+
+.panel-icon-wrapper i {
+    font-size: 2.5rem;
+    color: var(--mint-dark);
+}
+
+.panel-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.panel-title span {
+    color: var(--mint-dark);
+}
+
+.panel-subtitle {
+    color: var(--text-gray);
+    font-size: 1rem;
+    margin-bottom: 2.5rem;
+    line-height: 1.5;
+}
+
+/* Botones del Panel */
+.btn-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.9rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+    border: 2px solid transparent;
+}
+
+.btn-panel-primary {
+    background: linear-gradient(135deg, var(--mint-primary) 0%, var(--mint-dark) 100%);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(72, 201, 176, 0.3);
+}
+
+.btn-panel-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(72, 201, 176, 0.4);
+    color: var(--white);
+}
+
+.btn-panel-secondary {
+    background: var(--white);
+    color: var(--mint-dark);
+    border: 2px solid var(--mint-light);
+}
+
+.btn-panel-secondary:hover {
+    background: var(--mint-pale);
+    border-color: var(--mint-primary);
+    transform: translateY(-3px);
+    color: var(--mint-deep);
+}
+
+.btn-panel i {
+    font-size: 1.2rem;
+}
+
+/* Botón de Cerrar Sesión */
+.btn-logout {
+    background: transparent;
+    color: var(--text-gray);
+    border: 2px solid #E8E8E8;
+    padding: 0.85rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    margin-top: 1.5rem;
+}
+
+.btn-logout:hover {
+    background: #FFF5F5;
+    border-color: #F5C6CB;
+    color: #C0392B;
+    transform: translateY(-2px);
+}
+
+.divider-panel {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--mint-light), transparent);
+    margin: 1.5rem 0;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .panel-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .panel-title {
+        font-size: 1.5rem;
+    }
+}
+/*==========================================================================================================
+css inicio (aspirante) final
+===========================================================================================================*/
+/*==========================================================================================================
+css registrohojavida inicio
+===========================================================================================================*/
+/*=========================================
+Formulario de Subir Hoja de Vida
+=========================================*/
+
+/* Alerta de Éxito (menta) */
+.alert-success {
+    background: linear-gradient(135deg, #E8F8F5 0%, #D1F2EB 100%);
+    border: 1px solid var(--mint-light);
+    border-radius: 12px;
+    color: var(--mint-deep);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Textarea con estilo suave */
+textarea.form-control {
+    border-radius: 16px;
+    resize: vertical;
+    min-height: 120px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+textarea.form-control:focus {
+    border-color: var(--mint-primary);
+    box-shadow: 0 0 0 0.2rem rgba(72, 201, 176, 0.2);
+    outline: none;
+}
+
+/* Input de Archivo (File) personalizado */
+input[type="file"].form-control {
+    border-radius: 12px;
+    padding: 0.6rem 1rem;
+    background-color: var(--white);
+    font-size: 0.9rem;
+}
+
+input[type="file"].form-control:focus {
+    border-color: var(--mint-primary);
+    box-shadow: 0 0 0 0.2rem rgba(72, 201, 176, 0.2);
+    outline: none;
+}
+
+/* Botón interno del input file */
+input[type="file"].form-control::file-selector-button {
+    background: var(--mint-pale);
+    color: var(--mint-dark);
+    border: 1px solid var(--mint-light);
+    border-radius: 8px;
+    padding: 0.4rem 1rem;
+    margin-right: 1rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="file"].form-control::file-selector-button:hover {
+    background: var(--mint-light);
+    color: var(--mint-deep);
+}
+
+
+/* Ajuste para la navbar en esta vista específica */
+.navbar-login .btn-link {
+    color: var(--white) !important;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.4rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.navbar-login .btn-link:hover {
+    background: var(--white);
+    color: var(--mint-dark) !important;
+    border-color: var(--white);
+}
+
+/*==========================================================================================================
+css registrohojavida final
+===========================================================================================================*/
+/*=========================================================================================================
+css postularse inicio
+===========================================================================================================*/
+.form-select {
+    border: 2px solid var(--mint-pale);
+    border-radius: 50px;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    background-color: var(--white);
+    cursor: pointer;
+}
+
+.form-select:focus {
+    border-color: var(--mint-primary);
+    box-shadow: 0 0 0 0.2rem rgba(72, 201, 176, 0.2);
+    outline: none;
+}
+
+.form-select:disabled {
+    background-color: var(--mint-pale);
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.form-select option:disabled {
+    color: var(--text-gray);
+    font-style: italic;
+}
+/*=========================================================================================================
+css postularse final
+===========================================================================================================*/
+/*=========================================================================================================
+Inicio RRHH inicio
+==========================================================================================================*/
+.panel-card.rrhh-card {
+    max-width: 550px;
+}
+
+.panel-icon-wrapper.rrhh-icon {
+    background: linear-gradient(135deg, var(--mint-dark) 0%, var(--mint-deep) 100%);
+}
+
+.panel-icon-wrapper.rrhh-icon i {
+    color: var(--white);
+}
+
+/* Botones */
+.btn-rrhh {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.9rem 1.5rem;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 0.75rem;
+    border: 2px solid transparent;
+    text-align: left;
+}
+
+.btn-rrhh:last-child {
+    margin-bottom: 0;
+}
+
+.btn-rrhh i {
+    font-size: 1.2rem;
+    min-width: 24px;
+}
+
+/* Botones Principales */
+.btn-rrhh-primary {
+    background: linear-gradient(135deg, var(--mint-primary) 0%, var(--mint-dark) 100%);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(72, 201, 176, 0.3);
+}
+
+.btn-rrhh-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(72, 201, 176, 0.4);
+    color: var(--white);
+}
+
+/* Botones Secundarios */
+.btn-rrhh-secondary {
+    background: var(--white);
+    color: var(--mint-dark);
+    border: 2px solid var(--mint-light);
+}
+
+.btn-rrhh-secondary:hover {
+    background: var(--mint-pale);
+    border-color: var(--mint-primary);
+    transform: translateY(-3px);
+    color: var(--mint-deep);
+}
+
+/* Botón de Cerrar Sesión */
+.btn-rrhh-logout {
+    background: transparent;
+    color: var(--text-gray);
+    border: 2px solid #E8E8E8;
+    justify-content: center;
+    margin-top: 0.5rem;
+}
+
+.btn-rrhh-logout:hover {
+    background: #FFF5F5;
+    border-color: #F5C6CB;
+    color: #C0392B;
+    transform: translateY(-2px);
+}
+/*=========================================================================================================
+Inicio RRHH final
+==========================================================================================================*/
+/*=========================================================================================================
+Inicio Admin inicio
+==========================================================================================================*/
+
+:root {
+    --sion-green: #1dddad;
+    --sion-green-dark: #13742e;
+    --sion-bg: #f4f7f5;
+    --sion-text: #12776c;
+    --sion-muted: #6c757d;
+    --sion-danger: #dc3545;
+}
+
+body {
+    background-color: var(--sion-bg);
+    background-image: radial-gradient(#e0e8e3 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--sion-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 3rem !important;
+}
+
+h1 {
+    color: var(--sion-green-dark);
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+
+h1::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--sion-green);
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+.lead-text {
+    color: var(--sion-muted);
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/* Contenedor de botones estilo tarjeta */
+.d-flex.flex-column.gap-2 {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(74, 124, 89, 0.08);
+    border: 1px solid rgba(74, 124, 89, 0.1);
+    width: 100%;
+    max-width: 420px !important;
+}
+
+/* Estilos base para todos los botones del menú */
+.d-flex.flex-column.gap-2 .btn {
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.25s ease;
+    text-align: left;
+    position: relative;
+    border-width: 2px;
+}
+
+.d-flex.flex-column.gap-2 .btn::before {
+    content: '›';
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    opacity: 0;
+    transition: all 0.25s ease;
+}
+
+.d-flex.flex-column.gap-2 .btn:hover::before {
+    opacity: 1;
+    right: 12px;
+}
+
+/* Botones Primarios (Acciones principales) */
+.btn-outline-primary {
+    color: var(--sion-green);
+    border-color: var(--sion-green);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--sion-green);
+    border-color: var(--sion-green);
+    color: white;
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(74, 124, 89, 0.25);
+}
+
+/* Botones Secundarios (Reportes) */
+.btn-outline-secondary {
+    color: var(--sion-text);
+    border-color: #dee2e6;
+    background-color: #f8f9fa;
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--sion-text);
+    border-color: var(--sion-text);
+    color: white;
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(44, 62, 80, 0.15);
+}
+
+/* Botón de Cerrar Sesión */
+.btn-danger {
+    background-color: transparent;
+    color: var(--sion-danger);
+    border: 2px solid var(--sion-danger);
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+.btn-danger::before {
+    display: none; /* Sin flecha en logout */
+}
+
+.btn-danger:hover {
+    background-color: var(--sion-danger);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+/* Separador visual antes del logout */
+.d-flex.flex-column.gap-2 form {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed #dee2e6;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .container {
+        padding-top: 1.5rem !important;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    .d-flex.flex-column.gap-2 {
+        padding: 1.5rem;
+        max-width: 100% !important;
+    }
+}
+/*=========================================================================================================
+Inicio Admin final
+==========================================================================================================*/
+
+/*=========================================================================================================
+Registro de Aspirante inicio
+==========================================================================================================*/
+
+/* Neutraliza el patrón de puntos heredado */
+body.registro-page {
+    background-image: none !important;
+    background: linear-gradient(135deg, #E8F8F5 0%, #FFFFFF 60%, #FDFBF7 100%) !important;
+    min-height: 100vh;
+}
+
+/* Arreglo del navbar en esta vista */
+body.registro-page .navbar-login {
+    background: linear-gradient(135deg, var(--mint-dark) 0%, var(--mint-deep) 100%);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(26, 188, 156, 0.3);
+}
+
+body.registro-page .navbar-login .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+body.registro-page .navbar-brand {
+    color: var(--white) !important;
+    font-weight: 700;
+    font-size: 1.3rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+body.registro-page .navbar-brand i {
+    font-size: 1.6rem;
+    color: var(--mint-pale);
+}
+
+body.registro-page .nav-link-volver {
+    color: var(--white) !important;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.4rem 1.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+body.registro-page .nav-link-volver:hover {
+    background: var(--white);
+    color: var(--mint-dark) !important;
+    border-color: var(--white);
+}
+
+/* Tarjeta con ancho correcto */
+.card.login-card.registro-card {
+    background: var(--white);
+    border-radius: 24px;
+    box-shadow: 0 15px 50px rgba(72, 201, 176, 0.18);
+    border: none;
+    width: 100%;
+    min-width: 480px;   /* <-- Esto arregla lo estrecho */
+    max-width: 640px;
+    margin: 0 auto;
+    animation: fadeInUp 0.6s ease;
+}
+
+.card.login-card.registro-card .card-body {
+    padding: 2.5rem 2.8rem !important;
+}
+
+/* Título responsive: nunca se rompe en varias líneas feas */
+.card.login-card.registro-card .login-titulo {
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 0.4rem;
+    line-height: 1.2;
+    white-space: normal;
+}
+
+.card.login-card.registro-card .login-subtitulo {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+}
+
+/* Labels en una sola línea */
+.card.login-card.registro-card .form-label {
+    font-weight: 600;
+    color: var(--text-dark);
+    font-size: 0.92rem;
+    margin-bottom: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    white-space: nowrap;   /* <-- Evita que "Correo electrónico" se parta */
+}
+
+.card.login-card.registro-card .form-label i {
+    color: var(--mint-primary);
+    font-size: 1rem;
+}
+
+/* Inputs anchos y redondeados */
+.card.login-card.registro-card .form-control {
+    border: 2px solid var(--mint-pale);
+    border-radius: 50px;
+    padding: 0.8rem 1.4rem;
+    font-size: 0.98rem;
+    width: 100%;
+    transition: all 0.3s ease;
+    background: var(--white);
+}
+
+.card.login-card.registro-card .form-control:focus {
+    border-color: var(--mint-primary);
+    box-shadow: 0 0 0 0.2rem rgba(72, 201, 176, 0.18);
+    outline: none;
+}
+
+.card.login-card.registro-card .form-control::placeholder {
+    color: var(--text-light);
+    opacity: 0.7;
+}
+
+.card.login-card.registro-card .form-control.is-invalid {
+    border-color: #E74C3C;
+}
+
+.card.login-card.registro-card .invalid-feedback {
+    font-size: 0.82rem;
+    color: #E74C3C;
+    margin-top: 0.35rem;
+    padding-left: 1.2rem;
+}
+
+/* Espaciado entre campos */
+.card.login-card.registro-card .mb-3 {
+    margin-bottom: 1.4rem !important;
+}
+
+/* Botón principal */
+.card.login-card.registro-card .btn-acceder {
+    background: linear-gradient(135deg, var(--mint-primary) 0%, var(--mint-dark) 100%);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    padding: 0.9rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 18px rgba(72, 201, 176, 0.4);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.card.login-card.registro-card .btn-acceder:hover {
+    background: linear-gradient(135deg, var(--mint-dark) 0%, var(--mint-deep) 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(72, 201, 176, 0.5);
+    color: var(--white);
+}
+
+/* Link inferior */
+.card.login-card.registro-card .login-link {
+    color: var(--mint-dark);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.card.login-card.registro-card .login-link:hover {
+    color: var(--mint-deep);
+    text-decoration: underline;
+}
+
+/* Alertas */
+.card.login-card.registro-card .alert-success {
+    background: linear-gradient(135deg, #E8F8F5 0%, #D1F2EB 100%);
+    border: 1px solid var(--mint-light);
+    border-radius: 12px;
+    color: var(--mint-deep);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.8rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.card.login-card.registro-card .alert-danger {
+    background: linear-gradient(135deg, #FFE5E5 0%, #FFD0D0 100%);
+    border: none;
+    border-radius: 12px;
+    color: #C0392B;
+    font-size: 0.9rem;
+    padding: 0.8rem 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Footer */
+body.registro-page .footer-login {
+    padding: 1.5rem;
+    color: var(--text-light);
+    font-size: 0.85rem;
+    margin-top: 3rem;
+}
+
+/* Responsive: en móvil sí se deja encoger */
+@media (max-width: 576px) {
+    .card.login-card.registro-card {
+        min-width: 0;
+        max-width: 100%;
+    }
+    .card.login-card.registro-card .card-body {
+        padding: 2rem 1.3rem !important;
+    }
+    .card.login-card.registro-card .form-label {
+        white-space: normal;
+    }
+}
+/*=========================================================================================================
+Registro de Aspirante final
+==========================================================================================================*/
+
+/* ===================================================================================================
+   Layout de Panel (login, registro, paneles) inicio
+   =================================================================================================== */
+body.panel-page {
+    background: linear-gradient(180deg, #E8F8F5 0%, #FDFBF7 100%);
+    background-image: none;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #2C3E50;
+}
+
+.navbar-panel {
+    background: linear-gradient(135deg, #1ABC9C 0%, #148F77 100%);
+    padding: 1rem 0;
+    box-shadow: 0 2px 12px rgba(26, 188, 156, 0.25);
+}
+.navbar-panel .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-panel .navbar-brand {
+    color: #18edbb !important; /*botón de lacteos logo*/
+    font-weight: 700;
+    font-size: 1.3rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.navbar-panel .navbar-brand i {
+    font-size: 1.6rem;
+    color: #1dc1a3;
+}
+.nav-right .nav-link-volver, /*boton de volver*/
+.nav-right .btn-logout-nav {
+    color: #760c0c !important;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.45rem 1.2rem;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: transparent;
+    cursor: pointer;
+}
+.nav-right .nav-link-volver:hover,
+.nav-right .btn-logout-nav:hover {
+    background: #10ce7f;
+    color: #148F77 !important;
+    border-color: #080101;
+}
+
+.panel-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+.panel-card {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 15px 50px rgba(72, 201, 176, 0.18);
+    width: 100%;
+    max-width: 560px;
+    padding: 2.5rem 2.8rem;
+    animation: fadeInUp 0.5s ease;
+}
+.panel-card.panel-card-wide { max-width: 680px; }
+
+.panel-card h2 {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #2C3E50;
+    margin-bottom: 0.4rem;
+    text-align: center;
+}
+.panel-card .panel-subtitulo {
+    color: #5D6D7E;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* Labels SIEMPRE alineados a la izquierda (arregla lo "chueco") */
+.panel-card .form-label {
+    font-weight: 600;
+    color: #2C3E50;
+    font-size: 0.92rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    text-align: left;
+}
+.panel-card .form-label i { color: #48C9B0; }
+
+.panel-card .form-control,
+.panel-card .form-select {
+    border: 2px solid #E8F8F5;
+    border-radius: 50px;
+    padding: 0.8rem 1.4rem;
+    font-size: 0.98rem;
+    width: 100%;
+    transition: all 0.3s ease;
+    background: #fff;
+}
+.panel-card .form-control:focus,
+.panel-card .form-select:focus {
+    border-color: #48C9B0;
+    box-shadow: 0 0 0 0.2rem rgba(72, 201, 176, 0.18);
+    outline: none;
+}
+.panel-card .form-control::placeholder { color: #95A5A6; opacity: 0.7; }
+.panel-card .form-control.is-invalid,
+.panel-card .form-select.is-invalid { border-color: #E74C3C; }
+.panel-card .invalid-feedback {
+    font-size: 0.82rem;
+    color: #E74C3C;
+    margin-top: 0.35rem;
+    padding-left: 1.2rem;
+}
+.panel-card .mb-3 { margin-bottom: 1.4rem !important; }
+
+.panel-card textarea.form-control {
+    border-radius: 16px;
+    resize: vertical;
+    min-height: 120px;
+}
+.panel-card input[type="file"].form-control { border-radius: 12px; padding: 0.6rem 1rem; }
+.panel-card input[type="file"].form-control::file-selector-button {
+    background: #E8F8F5;
+    color: #148F77;
+    border: 1px solid #A3E4D7;
+    border-radius: 8px;
+    padding: 0.4rem 1rem;
+    margin-right: 1rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.panel-card input[type="file"].form-control::file-selector-button:hover { background: #A3E4D7; }
+.panel-card .form-text { color: #5D6D7E; font-size: 0.85rem; margin-top: 0.4rem; }
+
+.btn-panel-submit {
+    background: linear-gradient(135deg, #48C9B0 0%, #1ABC9C 100%);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 0.9rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 18px rgba(72, 201, 176, 0.4);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+}
+.btn-panel-submit:hover {
+    background: linear-gradient(135deg, #1ABC9C 0%, #148F77 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(72, 201, 176, 0.5);
+    color: #fff;
+}
+
+.panel-card .login-link {
+    color: #1ABC9C;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.panel-card .login-link:hover { color: #148F77; text-decoration: underline; }
+
+.panel-card .alert {
+    border-radius: 12px;
+    border: none;
+    padding: 0.8rem 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+.panel-card .alert-success {
+    background: linear-gradient(135deg, #E8F8F5 0%, #D1F2EB 100%);
+    border: 1px solid #A3E4D7;
+    color: #148F77;
+    font-weight: 600;
+}
+.panel-card .alert-danger {
+    background: linear-gradient(135deg, #FFE5E5 0%, #FFD0D0 100%);
+    color: #C0392B;
+}
+
+.panel-footer {
+    padding: 1.5rem;
+    text-align: center;
+    color: #95A5A6;
+    font-size: 0.85rem;
+}
+.panel-footer p { margin: 0; }
+
+/* Botones de panel (aspirante y RRHH) */
+.btn-panel-primary,
+.btn-panel-secondary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.9rem 1.5rem;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 0.75rem;
+    border: 2px solid transparent;
+    text-align: left;
+}
+.btn-panel-primary i, .btn-panel-secondary i { font-size: 1.2rem; min-width: 22px; }
+.btn-panel-primary {
+    background: linear-gradient(135deg, #48C9B0 0%, #1ABC9C 100%);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(72, 201, 176, 0.3);
+}
+.btn-panel-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(72, 201, 176, 0.4); color: #fff; }
+.btn-panel-secondary { background: #fff; color: #1ABC9C; border: 2px solid #A3E4D7; }
+.btn-panel-secondary:hover { background: #E8F8F5; border-color: #48C9B0; transform: translateY(-3px); color: #148F77; }
+.btn-panel-logout {
+    display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+    width: 100%; padding: 0.85rem; border-radius: 16px; font-weight: 600; font-size: 0.95rem;
+    background: transparent; color: #5D6D7E; border: 2px solid #E8E8E8;
+    transition: all 0.3s ease; margin-top: 0.5rem; cursor: pointer;
+}
+.btn-panel-logout:hover { background: #FFF5F5; border-color: #F5C6CB; color: #C0392B; }
+.divider-panel { height: 1px; background: linear-gradient(to right, transparent, #A3E4D7, transparent); margin: 1.5rem 0; }
+
+@media (max-width: 576px) {
+    .panel-card { padding: 2rem 1.3rem; }
+    .panel-card h2 { font-size: 1.4rem; }
+}
+/* ===================================================================================================
+   Layout de Panel (login, registro, paneles) final
+   =================================================================================================== */
